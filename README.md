@@ -13,7 +13,7 @@ The usual advice is:
 * Run  "DISM /Online /Cleanup-Image /RestoreHealth" and then "sfc /scannow"
 * rename the file
 
-In practice, these steps never solve the problem. The crash continues after certain Office updates, and a repair often just restores the faulty file without fixing the underlying issue.
+In practice, these steps do not solve the problem. The crash continues after certain Office updates, and a repair often just restores the faulty file without fixing the underlying issue.
 
 The only reasonably effective workaround so far is to delete or rename the file opushutil.exe (e.g. to opushutil_orig.exe) and, if needed, replace it with an empty dummy file of the same name. 
 This stops the error message from appearing. However, Office or a scheduled task sometimes restores the original file, so the process may need to be repeated.
